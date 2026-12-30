@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F3F5F9">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:gravity="center_vertical" android:paddingHorizontal="18dp" android:background="#17233D">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="PDFly" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:id="@+id/pageLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No document" android:textColor="#DCE5F7" android:textSize="13sp" />
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="false" android:background="#FFFFFF" android:scrollbars="none">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="8dp" android:orientation="horizontal">
+            <Button android:id="@+id/openBtn" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Open" />
+            <Button android:id="@+id/textBtn" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Text" />
+            <Button android:id="@+id/highlightBtn" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Highlight" />
+            <Button android:id="@+id/drawBtn" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Draw" />
+            <Button android:id="@+id/undoBtn" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Undo" />
+            <Button android:id="@+id/saveBtn" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Save copy" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:gravity="center" android:orientation="horizontal" android:background="#E8EDF6">
+        <Button android:id="@+id/prevBtn" android:layout_width="wrap_content" android:layout_height="42dp" android:text="‹ Previous" />
+        <Button android:id="@+id/nextBtn" android:layout_width="wrap_content" android:layout_height="42dp" android:text="Next ›" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:padding="10dp">
+        <com.pdfly.editor.PdfPageView android:id="@+id/pdfView" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#DDE3ED" />
+        <TextView android:id="@+id/emptyHint" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="Open a PDF to get started\n\nText · Highlight · Draw · Save a copy" android:textColor="#68758A" android:textSize="17sp" android:gravity="center" />
+    </FrameLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="38dp" android:gravity="center" android:text="PDFly works offline. Your files stay on your device." android:textColor="#667085" android:textSize="12sp" />
+</LinearLayout>
